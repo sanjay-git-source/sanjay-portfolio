@@ -1,41 +1,28 @@
-/* Unique Gradient Background */
-.navbar-custom {
-    background: linear-gradient(135deg, #7367f0, #5f27cd);
-    padding: 12px 0;
-    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
-  }
-  
-  /* Navbar Brand (Logo + Text) */
-  .navbar-brand {
-    font-size: 1.5rem;
-    font-weight: bold;
-    color: white !important;
-    display: flex;
-    align-items: center;
-  }
-  
-  /* Navbar Links */
-  .navbar-nav .nav-link {
-    color: white !important;
-    font-size: 1.1rem;
-    font-weight: 500;
-    transition: 0.3s;
-    padding: 10px 15px;
-    border-radius: 5px;
-  }
-  
-  /* Hover Effect */
-  .navbar-nav .nav-link:hover {
-    background-color: rgba(255, 255, 255, 0.2);
-    transform: scale(1.1);
-  }
-  
-  /* Mobile Navbar Button Color */
-  .navbar-toggler {
-    border: none;
-  }
-  
-  .navbar-toggler-icon {
-    filter: invert(1);
-  }
-  
+.site-nav {
+  min-height: var(--nav-h);
+  background: rgba(246, 247, 251, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-nav .navbar-brand {
+  color: var(--text);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.site-nav .nav-link {
+  color: var(--text);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.site-nav .nav-link.is-active,
+.site-nav .nav-link:hover {
+  color: var(--accent);
+}
+
+.nav-resume {
+  padding: 0.45rem 0.9rem;
+  font-size: 0.95rem;
+}

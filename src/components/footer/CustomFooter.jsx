@@ -1,33 +1,26 @@
-import React from "react";
-import "bootstrap/dist/css/bootstrap.min.css";
-import "./CustomFooter.css"; // Custom styles
+import { profile } from "../../data/profile";
+import "./CustomFooter.css";
 
 const CustomFooter = () => {
   return (
-    <footer className="footer mt-5 text-center">
+    <footer className="site-footer">
       <div className="container">
-        <p className="mb-2">
-          Thank you for visiting my portfolio. I look forward to connecting with
-          you!
+        <p className="footer-name">{profile.name}</p>
+        <p className="footer-role">
+          {profile.role} · {profile.location}
         </p>
-        <div>
-          <a
-            href="https://www.linkedin.com/in/sanjay-kumar-5194a7343"
-            target="_blank"
-            className="footer-link mx-2"
-          >
-            LinkedIn
-          </a>
-          <a
-            href="https://github.com/sanjay-git-source"
-            target="_blank"
-            className="footer-link mx-2"
-          >
+        <div className="footer-links">
+          <a href={`mailto:${profile.email}`}>{profile.email}</a>
+          <a href={profile.phoneHref}>{profile.phone}</a>
+          <a href={profile.github} target="_blank" rel="noopener noreferrer">
             GitHub
           </a>
+          <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
         </div>
-        <p className="mt-2">
-          &copy; {new Date().getFullYear()} Sanjay Kumar S | All Rights Reserved
+        <p className="footer-copy">
+          &copy; {new Date().getFullYear()} {profile.name}
         </p>
       </div>
     </footer>

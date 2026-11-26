@@ -1,55 +1,39 @@
-# Portfolio Website (React + Framer Motion)
+# Sanjay Kumar S — Portfolio
 
-## Description
-This is a **personal portfolio website** built using **React.js** and **Framer Motion** for smooth animations and transitions. The website showcases **projects, skills, and experience** in an interactive and modern UI.
+Personal portfolio for a web application developer. One scrolling page covering about, experience, skills, projects, and contact.
+
+## Stack
+
+- React 18
+- Vite
+- Bootstrap 5 (layout and form controls)
+- Framer Motion
+- react-scroll
+- react-icons
 
 ## Features
-- 🎨 Smooth animations using Framer Motion
-- 💼 Projects showcase with filtering
-- ✨ Dynamic hover effects and page transitions
-- 📝 About Me & Skills Section
-- 📩 Contact Form with EmailJS integration
-- 🌙 Light/Dark Mode toggle
-- 📱 Fully responsive design
 
-## Technologies Used
-- **Frontend**: React.js, Framer Motion, Bootstrap
-- **Styling**: CSS, SCSS, Styled Components
-- **Form Handling**: EmailJS (for contact form submissions)
-- **Deployment**: Vercel / Netlify
+- Experience timeline aligned with the resume
+- Grouped skills
+- Project filters: All, Professional, and Practice
+- Resume download
+- Contact links plus a form that opens the visitor's email app
+- Respects reduced-motion preferences
 
-## Installation & Setup
-### 1. Clone the Repository
-```sh
-git clone https://github.com/sanjay-git-source/portfolio.git
-cd portfolio
-```
+## Setup
 
-### 2. Install Dependencies
 ```sh
 npm install
+npm run dev
 ```
 
-### 3. Start the Development Server
+Open the local URL Vite prints (usually `http://localhost:5173`).
+
+## Scripts
+
 ```sh
-npm start
+npm run dev
+npm run build
+npm run preview
+npm run lint
 ```
-Now, visit `http://localhost:3000` to see the portfolio in action.
-
-## Usage
-1. **Navigate** through the sections: Home, About, Projects, Contact.
-2. **Click** on a project to see more details.
-3. **Send messages** using the contact form.
-4. **Enjoy animations** powered by Framer Motion.
-
-## Future Enhancements
-🚀 Add a blog section with Markdown support
-🚀 Implement a 3D interactive section (Three.js)
-🚀 Improve accessibility and SEO optimization
-
-## Contributing
-Feel free to **fork this repository** and submit pull requests! 😊
-
-## License
-This project is licensed under the **MIT License**.
-

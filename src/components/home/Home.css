@@ -1,67 +1,63 @@
-.home-container {
-  height: 100vh;
-  background: linear-gradient(135deg, #7367f0, #5f27cd);
-  color: white;
-  text-align: center;
-  padding: 25px;
-}
-.profile-img-wrapper {
-  position: relative;
-  display: inline-block;
+.hero {
+  min-height: calc(100vh - var(--nav-h));
+  display: flex;
+  align-items: center;
+  padding: 3.5rem 0;
+  background: var(--bg);
 }
 
-@keyframes pulseGlow {
-  0% {
-    box-shadow: 0 0 30px rgba(115,103,240,0.5), 0 0 60px rgba(95,39,205,0.3);
-  }
-  50% {
-    box-shadow: 0 0 50px rgba(115,103,240,0.8), 0 0 80px rgba(95,39,205,0.6);
-  }
-  100% {
-    box-shadow: 0 0 30px rgba(115,103,240,0.5), 0 0 60px rgba(95,39,205,0.3);
-  }
+.hero h1 {
+  font-size: clamp(2.4rem, 4vw, 3.4rem);
+  line-height: 1.1;
 }
 
-.profile-img-wrapper::before {
-  animation: pulseGlow 3s infinite;
+.hero-role {
+  margin: 0.6rem 0 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text);
 }
 
-.profile-img {
-  width: 200px;
-  height: 250px;
-  border-radius: 8%;
-  border: 4px solid white;
-  object-fit: cover;
+.hero-summary {
+  max-width: 38rem;
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
 }
 
-h1 {
-  font-size: 2.5rem;
-  font-weight: bold;
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
 }
 
-h3 {
-  font-size: 1.5rem;
-  margin-top: 5px;
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin-top: 1.5rem;
 }
 
-.lead {
-  font-size: 1.2rem;
-  margin-top: 10px;
-  max-width: 600px;
-  margin: auto;
-}
-
-.button {
-  background: linear-gradient(135deg, #7367f0, #5f27cd);
-  transition: 0.3s ease;
-  color: white;
-  border: none;
-  padding: 12px 24px;
-  border-radius: 8px;
+.hero-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--text);
   text-decoration: none;
+  font-weight: 500;
 }
 
-.button:hover {
-  background: linear-gradient(135deg, #8e7bfa, #7f4ced);
+.hero-links a:hover {
+  color: var(--accent);
 }
 
+.hero-photo {
+  width: min(280px, 70vw);
+  height: min(280px, 70vw);
+  object-fit: cover;
+  object-position: center 18%;
+  border-radius: 50%;
+  border: 6px solid var(--surface);
+  box-shadow: var(--shadow);
+}

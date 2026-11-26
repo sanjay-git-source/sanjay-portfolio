@@ -1,6 +1,5 @@
-import React, { useState, useEffect } from "react";
-import { motion } from "framer-motion";
-import { FaArrowUp } from "react-icons/fa"; // Using FontAwesome arrow icon
+import { useState, useEffect } from "react";
+import { FaArrowUp } from "react-icons/fa";
 import "./ScrollToTop.css";
 
 const ScrollToTop = () => {
@@ -8,31 +7,24 @@ const ScrollToTop = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 300) {
-        setShowButton(true);
-      } else {
-        setShowButton(false);
-      }
+      setShowButton(window.scrollY > 300);
     };
 
+    handleScroll();
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
-
   return (
-    <motion.div
-      className="scroll-to-top"
-      initial={{ opacity: 0 }}
-      animate={{ opacity: showButton ? 1 : 0 }}
-      transition={{ duration: 0.3 }}
-      onClick={scrollToTop}
+    <button
+      type="button"
+      className={`scroll-to-top${showButton ? " is-visible" : ""}`}
+      onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      aria-label="Back to top"
+      tabIndex={showButton ? 0 : -1}
     >
-      <FaArrowUp size={30} />
-    </motion.div>
+      <FaArrowUp size={18} aria-hidden="true" />
+    </button>
   );
 };
 

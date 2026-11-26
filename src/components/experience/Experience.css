@@ -1,0 +1,80 @@
+.section-alt {
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.4rem;
+  border-left: 2px solid var(--line);
+}
+
+.timeline > li {
+  position: relative;
+  margin: 0 0 1.25rem;
+}
+
+.timeline > li::before {
+  content: "";
+  position: absolute;
+  left: -1.4rem;
+  top: 1.4rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  transform: translateX(-7px);
+}
+
+.role-card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.35rem;
+}
+
+.role-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.role-card h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.role-company {
+  margin: 0.2rem 0 0;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.role-dates {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.role-card ul {
+  margin: 0.9rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.role-card li + li {
+  margin-top: 0.4rem;
+}
+
+@media (max-width: 575.98px) {
+  .timeline {
+    padding-left: 1rem;
+  }
+
+  .role-dates {
+    white-space: normal;
+  }
+}

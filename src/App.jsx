@@ -1,42 +1,38 @@
-import React from "react";
-import "./App.css";
-import CustomCursor from "./components/Cursor/CustomCursor"; // Custom cursor component
+import CustomNavbar from "./components/navbar/CustomNavbar";
 import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
-import CustomNavbar from "./components/navbar/CustomNavbar"; // Navbar component
-import CustomFooter from "./components/footer/CustomFooter"; // Footer component
-import Home from "./components/home/Home"; // Home Section
-import About from "./components/about/About"; // About Section
-import Projects from "./components/projects/Projects"; // Projects section
-import ContactForm from "./components/contact/ContactForm"; // Contact form component
-import Skills from "./components/skills/Skills"; // Skills section
+import Home from "./components/home/Home";
+import About from "./components/about/About";
+import Experience from "./components/experience/Experience";
+import Skills from "./components/skills/Skills";
+import Projects from "./components/projects/Projects";
+import ContactForm from "./components/contact/ContactForm";
+import CustomFooter from "./components/footer/CustomFooter";
 
 function App() {
   return (
     <>
       <CustomNavbar />
       <ScrollToTop />
-
-      {/* Add IDs for Smooth Scrolling */}
-      <div id="home">
-        <Home />
-      </div>
-
-      <div id="about" className="container mt-5">
-        <About />
-      </div>
-
-      <div id="skills" className="container mt-5">
-        <Skills />
-      </div>
-
-      <div id="projects" className="container mt-5">
-        <Projects />
-      </div>
-
-      <div id="contact" className="container mt-5">
-        <ContactForm />
-      </div>
-
+      <main>
+        <div id="home">
+          <Home />
+        </div>
+        <div id="about">
+          <About />
+        </div>
+        <div id="experience">
+          <Experience />
+        </div>
+        <div id="skills">
+          <Skills />
+        </div>
+        <div id="projects">
+          <Projects />
+        </div>
+        <div id="contact">
+          <ContactForm />
+        </div>
+      </main>
       <CustomFooter />
     </>
   );
