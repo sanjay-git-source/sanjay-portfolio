@@ -1,6 +1,6 @@
 export const profile = {
   name: "Sanjay Kumar S",
-  role: "Web Application Developer",
+  role: "Software Developer",
   location: "Madurai, Tamil Nadu",
   email: "sanjaykumar5558.dev@gmail.com",
   phone: "7639362952",
@@ -9,13 +9,13 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/sanjay-kumar-169676393",
   resume: "/resume/Sanjay_Kumar_CV.pdf",
   summary:
-    "I build scalable, secure web applications with Laravel, Vue.js, React.js, PHP, and MySQL, with a focus on backend design and production delivery.",
+    "I build scalable, secure software's with Laravel, Vue.js, React.js, PHP, and MySQL, with a focus on backend design and production delivery.",
   languages: ["English", "Tamil"],
 };
 
 export const about = {
   paragraphs: [
-    "I am Sanjay Kumar S, a web application developer at Trisan Ventures Private Limited. I build scalable, secure applications with Laravel, Vue.js, React.js, PHP, and SQL, and I work with UI/UX and backend teammates on modular product features.",
+    "I am Sanjay Kumar S, a software developer at Elroi Software Solution. I build scalable, secure applications with Laravel, Vue.js, React.js, PHP, and SQL, and I work with UI/UX and backend teammates on modular product features.",
     "Recent delivery includes ERP, CRM, HRM, and accounting systems, admin panels, and commerce products such as Abacux, an EV management panel, and the Bizly client shop portal.",
   ],
 };
@@ -25,27 +25,24 @@ export const education = {
   school: "Sethu Institute of Technology",
   dates: "Jun 2020 – Apr 2024",
   score: "CGPA 8.10",
-  note: "Mechanical engineering graduate now delivering production web applications.",
+  note: "Mechanical engineering graduate now delivering production level software's.",
 };
 
 export const experience = [
   {
-    company: "Trisan Ventures Private Limited",
-    title: "Web Application Developer",
+    company: "Elroi Software Solution",
+    title: "Software Developer",
     dates: "Jan 2026 – Present",
     highlights: [
-      "Developing scalable web applications with Laravel and Vue.js.",
-      "Building responsive, secure, modular features with UI/UX designers and backend teammates.",
-      "Owning feature enhancements, API development, and application performance.",
+      "Developed and maintained enterprise applications for ERP, CRM, HRM, and accounting with Laravel and PostgreSQL.",
+      "Built the Abacux ERP admin panel for products, menus, income and expense tracking, purchases, and accounts.",
     ],
   },
   {
-    company: "Elroi Software Solution",
-    title: "Web Application Developer",
+    company: "Trisan Ventures Private Limited",
+    title: "Software Developer",
     dates: "Feb 2025 – Dec 2025",
     highlights: [
-      "Developed and maintained enterprise applications for ERP, CRM, HRM, and accounting with Laravel and PostgreSQL.",
-      "Built the Abacux ERP admin panel for products, menus, income and expense tracking, purchases, and accounts, using Laravel and Vue.js.",
       "Engineered the EV Project (Malaysia) admin panel for access control, charging stations, vehicle tracking, logs, and dashboards.",
       "Improved ARMS rental calculations and PDF/Excel reports, and added customizable income PDFs for Invaa that follow department business rules.",
     ],
@@ -55,9 +52,8 @@ export const experience = [
     title: "Web Application Developer",
     dates: "Jul 2024 – Feb 2025",
     highlights: [
-      "Developed and maintained the Bizly client shop portal with PHP, React.js, and MySQL, including authentication, dashboard analytics, and dynamic data handling.",
-      "Joined project planning, database design, and REST API integration.",
-      "Enhanced core modules, resolved customer-reported issues, and optimized database queries for faster responses.",
+      "Developed and maintained full-stack application using PHP, React.js and MYSQL. Worked on diverse modules including authentication, dashboard analytics and dynamic data handling.",
+      "Involved in project planning, database design and integration of RESTful APIs."
     ],
   },
 ];
