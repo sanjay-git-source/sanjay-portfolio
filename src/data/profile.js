@@ -7,7 +7,7 @@ export const profile = {
   phoneHref: "tel:+917639362952",
   github: "https://github.com/sanjay-git-source",
   linkedin: "https://www.linkedin.com/in/sanjay-kumar-169676393",
-  resume: "/resume/Sanjay_Kumar_CV.pdf",
+  resume: "/resume/Sanjay_Kumar_Resume.pdf",
   summary:
     "I build scalable, secure software's with Laravel, Vue.js, React.js, PHP, and MySQL, with a focus on backend design and production delivery.",
   languages: ["English", "Tamil"],
